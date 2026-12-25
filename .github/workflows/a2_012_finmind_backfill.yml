@@ -1,12 +1,8 @@
 name: A2_012 FinMind Backfill
 
+# Retired automatic backfill; retained for explicit manual recovery only.
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'A2_012/run_trigger.txt'
-  schedule:
-    - cron: '17 * * * *'
 
 permissions:
   contents: write
